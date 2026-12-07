@@ -1,2 +1,2 @@
 # sms2-test-repo
-test repository
+test repo
